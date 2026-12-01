@@ -28,6 +28,60 @@
 @media(max-width:1100px){.hero-editorial{grid-template-columns:1fr;padding:70px 7vw}.hero-editorial .hero-art{max-width:560px;justify-self:center}.chapter-editorial{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.chapter-editorial{grid-template-columns:1fr}.chapter-editorial svg{max-width:360px;justify-self:center}.hero-editorial{gap:0}.quiz-visual-row{grid-template-columns:85px minmax(0,1fr) 48px;font-size:11px}.quiz-stamp{display:none}}
 @media(prefers-reduced-motion:reduce){.hero-art{animation:none!important}.quiz-fill{transition:none!important}}
+</style><style>
+/* Desktop readability update — 2026-12-01. No sticky chapter headings. */
+html {scroll-padding-top:78px}
+body{font-size:17px;line-height:1.65}
+.main{max-width:1540px;width:min(96%,1540px);padding:30px 28px 105px}
+.chapter{padding:76px 0 75px;scroll-margin-top:80px}
+.chapter-head{max-width:1240px;margin-bottom:38px}
+.chapter-head h2{font-size:clamp(39px,4.2vw,66px);line-height:1.09;max-width:1120px}
+.chapter-lead{font-size:clamp(19px,1.5vw,23px);line-height:1.65;max-width:1140px}
+.chapter-count{font-size:14px}
+/* Revoke the earlier min-width:1100px sticky chapter-head block. */
+.chapter:not(#quiz):not(#sources) .chapter-head{
+position:static!important;top:auto!important;z-index:auto!important;
+padding:0!important;background:transparent!important;border-bottom:0!important;
+margin-left:0!important;margin-right:0!important;max-width:1240px!important
+}
+.chapter:not(#quiz):not(#sources) .chapter-head h2{font-size:clamp(39px,4.2vw,66px)!important}
+.chapter:not(#quiz):not(#sources) .chapter-head .chapter-lead{font-size:clamp(19px,1.5vw,23px)!important;max-width:1140px!important;margin-bottom:22px!important}
+.chart{width:100%;padding:34px clamp(22px,3vw,54px);margin:36px 0 70px}
+.chart h3{font-size:clamp(25px,2.3vw,35px);line-height:1.25;margin-bottom:16px}
+.chart .meta{font-size:13px;letter-spacing:.1em}
+.chart .chart-type-label{font-size:13px;letter-spacing:.065em;margin:3px 0 18px}
+.chart img{width:100%;height:auto!important;max-height:none!important;object-fit:contain}
+.chart[data-chart-type="dotplot"] img,.chart[data-chart-type="contrast-dotplot"] img{max-width:none!important}
+.chart .source,.source{font-size:15px;line-height:1.65}
+.takeaway{padding:25px 30px;margin-top:23px}
+.takeaway b{font-size:17px}
+.takeaway p{font-size:18px;line-height:1.75}
+.context-note{padding:27px 34px;margin:38px 0 70px}
+.context-note strong{font-size:19px}
+.context-note p{font-size:18px;line-height:1.7}
+.chapter-editorial{padding:30px 38px;margin-bottom:48px}
+.editorial-copy h3{font-size:clamp(29px,2.8vw,40px);max-width:600px}
+.editorial-copy p{font-size:16px}
+.editorial-index{font-size:13px}
+.quiz{padding:clamp(34px,5vw,75px);margin-bottom:50px}
+.quiz h2{font-size:clamp(34px,3.1vw,49px)}
+.quiz p{font-size:19px;line-height:1.65}
+.quiz label{font-size:17px}
+.quiz .small{font-size:16px}
+.quiz select,.quiz button{font-size:18px}
+.quiz select{padding:18px}
+.quiz-visual-row{grid-template-columns:160px minmax(0,1fr) 78px;font-size:17px}
+.quiz-track{height:22px}
+.source-grid{gap:20px}
+.source-item{padding:23px;min-height:160px}
+.source-item a{font-size:18px}
+.source-item p{font-size:16px;line-height:1.7}
+.caveats p{font-size:17px}
+.final-take p{font-size:20px}
+nav{position:sticky;top:0;height:58px;padding:10px max(2.5vw,22px);z-index:20}
+nav .links a{font-size:13px}
+@media(max-width:1000px){.main{width:100%;padding:20px 22px 90px}.chart{padding:23px}.chapter-head h2,.chapter:not(#quiz):not(#sources) .chapter-head h2{font-size:clamp(34px,5.5vw,55px)!important}}
+@media(max-width:700px){.main{padding:10px 13px 65px}.chapter{padding:48px 0}.chart{padding:14px;margin:25px 0 45px}.chart h3{font-size:23px}.chart .source{font-size:12px}.takeaway{padding:18px}.takeaway p,.context-note p{font-size:16px}.chapter-lead,.chapter:not(#quiz):not(#sources) .chapter-head .chapter-lead{font-size:17px!important}.source-grid{grid-template-columns:1fr}.source-item a{font-size:16px}.source-item p{font-size:14px}.chapter-editorial{padding:20px}.quiz-visual-row{grid-template-columns:92px minmax(0,1fr) 55px;font-size:13px}}
 </style></head><body><nav><a class="brand" href="#top">AI / WORK <span>FIELD NOTES</span></a><div class="links"><a href="#overview">01 / Rise</a><a href="#quiz">02 / Quiz</a><a href="#industries">03 / Industries</a><a href="#occupations">04 / Careers</a><a href="#tasks">05 / Tasks</a><a href="#impact">06 / Impact</a><a href="#sources">Sources</a></div><span class="nav-label" id="active-label">01 / Rise</span></nav><div id="read-progress"></div><header class="hero hero-editorial" id="top"><div class="hero-inner"><div class="over">INFORMATION DESIGN · RESEARCH DRAFT</div><p class="hero-kicker">A visual investigation of work and AI</p><h1>How Is Generative AI Being Used at Work?</h1><p class="hero-intro">How does generative-AI use vary across U.S. occupations and work activities? Explore survey estimates, test a prediction, and compare what different measures actually capture.</p><div class="hero-metrics"><div><strong>33% → 45%</strong><span>RPS · GenAI use at work, Aug 2024 to May 2026</span></div><div><strong>75</strong><span>verified SOC minor occupational groups in the quiz</span></div><div><strong>682</strong><span>valid detailed task categories reviewed</span></div></div><a class="scroll-hint" href="#overview">Scroll to begin ↓</a></div><div aria-hidden="false" class="hero-art"><svg aria-label="Editorial illustration of an employee workstation, connected tasks and AI assistance" role="img" viewbox="0 0 590 480" xmlns="http://www.w3.org/2000/svg">
 <defs><pattern height="20" id="dotgrid" patternunits="userSpaceOnUse" width="20"><circle cx="1" cy="1" fill="#aec5c8" r="1.15"></circle></pattern></defs>
 <rect fill="#eaf0ec" height="480" rx="25" width="590"></rect><rect fill="url(#dotgrid)" height="480" opacity=".60" width="590"></rect>
